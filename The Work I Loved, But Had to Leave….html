@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Work I Loved, But Had to Leave…</title>
+<meta name="claude:search" content="A scrolling illustrated personal essay about quitting work you still love. Twilight-colored scenes with handwritten text, a signpost, a mistakes notebook, a sunset and a closing field of flowers. Resembles a visual storybook or reflective blog post.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600&display=swap">
+<style>
+:root{
+  --night:#1c1a42; --night2:#3a2a5c; --dusk:#c9708f; --glow:#f6a97a;
+  --pink:#f7b8c6; --pinkink:#4a1f33;
+  --lt1:#fdf0f2; --lt2:#f8dbe3; --ltink:#2f2440;
+  --nt1:#1d1b3f; --nt2:#2c2552; --ntink:#f4eefc;
+  --hand:"Caveat","Segoe Print","Bradley Hand",cursive;
+  --body:"Nunito","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--lt1:#3a2748;--lt2:#4a2d52;--ltink:#fbeef5}
+}
+:root[data-theme="dark"]{--lt1:#3a2748;--lt2:#4a2d52;--ltink:#fbeef5}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--night);color:var(--ntink);font-family:var(--body);font-size:1.1rem;line-height:1.6}
+.scene{padding:clamp(3rem,9vw,6rem) 1.4rem;position:relative;overflow:hidden}
+.scene>*{max-width:38rem;margin-left:auto;margin-right:auto;position:relative}
+.light{background:linear-gradient(170deg,var(--lt1),var(--lt2));color:var(--ltink)}
+.night{background:linear-gradient(170deg,var(--nt1),var(--nt2));color:var(--ntink)}
+.hero{background:linear-gradient(180deg,#14123a 0%,#3b2a63 55%,#c9708f 100%);color:#fff;padding-top:clamp(4rem,12vw,8rem);padding-bottom:0;min-height:100svh;display:flex;flex-direction:column}
+h1{font-family:var(--hand);font-weight:700;font-size:clamp(3rem,13vw,6rem);line-height:1;margin:0 0 .4em;transform:rotate(-2deg)}
+h1 u{text-decoration-thickness:3px;text-underline-offset:.15em;text-decoration-color:var(--pink)}
+.p{font-family:var(--hand);font-weight:500;font-size:clamp(1.6rem,5.2vw,2.1rem);line-height:1.3;margin:0 0 .9em}
+.hl{background:var(--pink);color:var(--pinkink);padding:.05em .4em;border-radius:.3em;transform:rotate(-1.2deg);display:inline-block;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.big{font-size:clamp(2rem,7vw,2.8rem)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1.5px 1.5px at 78% 12%,#fff,transparent),radial-gradient(1px 1px at 40% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 90% 36%,#fff,transparent),radial-gradient(1px 1px at 25% 40%,#fff,transparent),radial-gradient(1px 1px at 60% 28%,#fff,transparent);animation:tw 4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.35}to{opacity:1}}
+.hero .in{flex:1;max-width:38rem;margin:0 auto;width:100%;position:relative;animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.horizon{height:90px;margin:2rem -1.4rem 0;background:linear-gradient(180deg,transparent,rgba(20,15,50,.85));position:relative}
+.horizon::before{content:"";position:absolute;inset:auto 0 0 0;height:50px;background:#1b1237;clip-path:polygon(0 60%,8% 40%,15% 55%,24% 30%,33% 50%,45% 35%,57% 55%,68% 30%,80% 50%,90% 38%,100% 55%,100% 100%,0 100%)}
+.sign{display:block;font-family:var(--hand);font-weight:700;font-size:1.7rem;color:#fff;background:#5a3b52;padding:.2em 1.6em .2em .8em;margin:.5rem 0;width:max-content;max-width:100%;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%);transform:rotate(-2deg)}
+.sign:nth-child(2){transform:rotate(1.5deg);margin-left:1rem}
+.sign:nth-child(3){transform:rotate(-1deg)}
+.paper{background:#fff;color:#3a2a3d;border-radius:.4rem;padding:1.4rem 1.4rem 1.2rem;box-shadow:0 10px 30px rgba(60,20,60,.18);transform:rotate(-1.2deg);margin-bottom:1.6rem}
+.paper.alt{transform:rotate(1.2deg)}
+.paper h3{font-family:var(--hand);font-size:2rem;margin:0 0 .4rem}
+.paper ul{list-style:none;margin:0;padding:0}
+.paper li{font-family:var(--hand);font-size:1.65rem;line-height:1.3;padding:.2rem 0 .2rem 2rem;position:relative;border-bottom:1px solid #f0d9e1}
+.paper li::before{content:"";position:absolute;left:0;top:.5em;width:1.1rem;height:1.1rem;border:2px solid #c9708f;border-radius:.2rem}
+.paper.done li::before{background:#c9708f}
+.paper.done li::after{content:"";position:absolute;left:.3rem;top:.62em;width:.35rem;height:.7rem;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.q{position:absolute;font-family:var(--hand);font-weight:700;color:var(--dusk);opacity:.55;pointer-events:none}
+.sun{width:11rem;height:11rem;border-radius:50%;background:radial-gradient(circle,#ffe2b0 0 28%,#f6a97a 55%,rgba(246,169,122,0) 72%);margin:0 auto 1rem}
+.sunset{background:linear-gradient(180deg,#3b2a63,#b5587a 60%,#f6a97a)!important;color:#fff!important}
+.heart{display:block;width:2.2rem;height:2.2rem;margin:1.2rem 0 0;fill:none;stroke:currentColor;stroke-width:2;opacity:.8}
+.team{display:block;width:5rem;margin:1rem 0;fill:#3a2a5c}
+.dim{opacity:.8}
+.flowers{display:block;width:9rem;margin:0 0 1rem}
+.sig{font-family:var(--hand);font-size:1.7rem;margin-top:1.6rem}
+.hand{font-family:var(--hand);font-size:1.5rem;color:var(--dusk)}
+@media (prefers-reduced-motion:reduce){.stars,.hero .in{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="scene hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="in">
+    <h1><u>The Work I Loved,</u><br>But Had to Leave…</h1>
+    <p class="p">Life is a journey.</p>
+    <p class="p">We always make plans, imagine beautiful outcomes and convince ourselves that things will happen the way we want them to.</p>
+    <p class="p">But expecting life to follow our plans is probably one of our biggest foolishnesses.</p>
+    <p class="p"><span class="hl">Nobody knows what tomorrow holds.</span></p>
+  </div>
+  <div class="horizon" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="scene light">
+  <div aria-hidden="true"><span class="sign">Dreams</span><span class="sign">Responsibilities</span><span class="sign">Hard Choices</span></div>
+  <p class="p" style="margin-top:1.5rem">Sometimes, life puts us in situations where we have to walk away from the very things we once loved the most.</p>
+  <p class="p">And perhaps, that’s one of the <span class="hl">hardest</span> decisions a person can ever make.</p>
+</section>
+
+<section class="scene light" style="background:linear-gradient(170deg,var(--lt2),var(--lt1))">
+  <p class="p">I was deeply connected to my work. It was never just another responsibility for me. I genuinely loved doing it. Every little thing…</p>
+  <p class="p big"><span class="hl">I had invested not just my time and energy, but a part of myself in it.</span></p>
+  <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg>
+</section>
+
+<section class="scene night">
+  <p class="p">There were people who trusted me. People who believed in me and expected me to fulfil my responsibilities.</p>
+  <p class="p">And I knew that when someone trusts you with something, leaving them halfway isn’t a small thing.</p>
+</section>
+
+<section class="scene light">
+  <span class="q" style="font-size:7rem;right:6%;top:2rem" aria-hidden="true">?</span>
+  <span class="q" style="font-size:4rem;right:22%;top:7rem" aria-hidden="true">?</span>
+  <span class="q" style="font-size:3rem;left:4%;bottom:6rem" aria-hidden="true">?</span>
+  <p class="p">If I suddenly quit, wouldn’t I break the trust they had placed in me?</p>
+  <p class="p">Would they ever trust me again?</p>
+  <p class="p">Would they ever give me another opportunity?</p>
+  <p class="p"><span class="hl">Perhaps not.</span></p>
+  <p class="p">I knew all of this. And that’s exactly why leaving was never an easy option.</p>
+</section>
+
+<section class="scene night" style="background:linear-gradient(170deg,#2a2347,#4a3558)">
+  <p class="p">But somewhere along the journey, I started observing myself.</p>
+  <div class="paper">
+    <h3>My Mistakes…</h3>
+    <ul><li>Not producing expected results</li><li>Creating complications</li><li>Not being helpful enough?</li></ul>
+  </div>
+  <p class="p">I began noticing my mistakes. I could see how my actions were affecting the team. I felt that despite putting in efforts, I wasn’t producing the results I was supposed to.</p>
+  <p class="p dim">Sometimes, it seemed like my presence wasn’t making things better. Instead, I feared it was creating more complications.</p>
+</section>
+
+<section class="scene night">
+  <p class="p">I kept trying. I kept putting in efforts. But when those efforts didn’t translate into the results I expected, I started questioning myself.</p>
+  <p class="p">Am I actually helping this team?</p>
+  <p class="p">Am I fulfilling the responsibilities they trusted me with?</p>
+  <p class="p">Am I becoming a reason for things going wrong?</p>
+  <p class="p big">And most importantly, is it even right for me to continue?</p>
+</section>
+
+<section class="scene light">
+  <div class="paper alt">
+    <p class="p" style="margin:0">I didn’t want the team to become an experimental ground for my mistakes. This was real life, not a chemistry laboratory where we could keep experimenting without consequences.</p>
+  </div>
+  <p class="p">If I could already identify the problems, and if I genuinely believed that continuing might create even more damage, then what was the point of holding on?</p>
+  <p class="p"><span class="hl">I knew the team could find another person.</span></p>
+  <svg class="team" viewBox="0 0 60 30" aria-hidden="true"><circle cx="30" cy="8" r="6"/><circle cx="12" cy="11" r="5"/><circle cx="48" cy="11" r="5"/><path d="M18 30v-8a12 12 0 0 1 24 0v8zM2 30v-6a10 10 0 0 1 14-9v15zM58 30v-6a10 10 0 0 0-14-9v15z"/></svg>
+  <p class="p">Someone who might perform better, support them more effectively and fulfil the responsibilities I couldn’t.</p>
+  <p class="p">But replacing a person is easier than rebuilding broken trust.</p>
+</section>
+
+<section class="scene night" style="background:linear-gradient(170deg,#2b2347,#1b1a38)">
+  <p class="p">I knew that by leaving, I might become the person who disappointed everyone who believed in me.</p>
+  <p class="p">Still, I made the decision.</p>
+  <p class="p big">I quit.</p>
+  <div class="paper done alt">
+    <h3>I left, but it wasn’t easy.</h3>
+    <ul><li>I didn’t stop loving the work.</li><li>I didn’t lose interest.</li><li>I didn’t want to be part of that journey.</li></ul>
+  </div>
+  <p class="p"><span class="hl">I quit while still being deeply attached to everything I was leaving behind.</span></p>
+  <p class="p">And that’s what hurts the most.</p>
+</section>
+
+<section class="scene sunset">
+  <div class="sun" aria-hidden="true"></div>
+  <p class="p">For the first time in my life, I gave up on something I genuinely wanted to continue. I had always believed in never giving up. But this time, I found myself making a decision that felt completely opposite to everything I had believed about myself.</p>
+  <p class="p"><span class="hl">I didn’t walk away with happiness. I walked away with pain.</span></p>
+</section>
+
+<section class="scene light">
+  <p class="p">A pain that comes from…</p>
+  <div class="paper">
+    <ul>
+      <li>Knowing that something you loved is continuing without you.</li>
+      <li>Wondering what could have happened if you had been better, more capable or more responsible.</li>
+      <li>Knowing that people who once trusted you might never look at you the same way again.</li>
+    </ul>
+  </div>
+  <p class="p">And even after making the decision, I still miss the work. I miss doing it wholeheartedly. I miss being connected to it. I miss the feeling of being part of something I genuinely cared about.</p>
+</section>
+
+<section class="scene night" style="background:linear-gradient(170deg,#1d2235,#16182c)">
+  <svg class="flowers" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#7fa17a" stroke-width="2"><path d="M60 118C58 90 50 70 38 48M60 118c4-28 14-48 30-66M60 118c0-30-2-50 4-84"/><g fill="#fff" stroke="none"><circle cx="38" cy="44" r="7"/><circle cx="31" cy="38" r="5"/><circle cx="45" cy="38" r="5"/><circle cx="31" cy="50" r="5"/><circle cx="45" cy="50" r="5"/><circle cx="90" cy="48" r="7"/><circle cx="83" cy="42" r="5"/><circle cx="97" cy="42" r="5"/><circle cx="83" cy="54" r="5"/><circle cx="97" cy="54" r="5"/><circle cx="64" cy="30" r="6"/><circle cx="58" cy="25" r="4"/><circle cx="70" cy="25" r="4"/></g><g fill="#f6c36a" stroke="none"><circle cx="38" cy="44" r="3"/><circle cx="90" cy="48" r="3"/><circle cx="64" cy="30" r="2.500"/></g></svg>
+  <p class="p">Sometimes, I wonder why I had to leave something that meant so much to me.</p>
+  <p class="p">But perhaps I had my reasons, even if accepting them doesn’t make the pain disappear.</p>
+  <p class="p">I don’t know how people will remember me after this. Maybe they’ll remember the person who quit halfway. Maybe they’ll remember the disappointment. Maybe, someday, they’ll also remember the efforts I put in before everything ended.</p>
+  <p class="p">I cannot control that. All I can do is accept that I made a difficult decision, take responsibility for my mistakes and learn from this experience.</p>
+  <p class="p big"><span class="hl">I left the work, but I haven’t stopped loving it.</span></p>
+  <p class="p">And perhaps that’s the most painful part of this entire journey.</p>
+  <p class="p big">Sometimes, the hardest goodbye is not to a person. It’s to a part of your life that you desperately wanted to continue living.</p>
+  <p class="sig">— A chapter I never wanted to end.</p>
+  <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg>
+</section>
+</main>
+</body>
+</html>
